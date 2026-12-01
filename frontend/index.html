@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aamako Saree - Timile Launai Parne Saree</title>
+<meta name="description" content="Aamako Saree - beautiful sarees for every occasion.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#fbf7f8;color:#241b20}
+header{background:rgba(255,255,255,.97);padding:16px 45px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 15px rgba(60,20,40,.08);position:sticky;top:0;z-index:100}
+.logo{font-size:31px;font-weight:800;color:#9d174d;letter-spacing:-1px;text-decoration:none}
+.nav{display:flex;align-items:center;gap:8px}.nav a{color:#4b3540;text-decoration:none;font-weight:600;padding:10px 13px;border-radius:9px}.nav a:hover{background:#fff0f5;color:#9d174d}
+.cart{background:#9d174d!important;color:white!important}
+.hero{text-align:center;padding:78px 20px 70px;background:radial-gradient(circle at top right,rgba(157,23,77,.12),transparent 35%),linear-gradient(180deg,#fff,#fff8fb);border-bottom:1px solid #f0e5ea}
+.badge{display:inline-block;background:#fce7f3;color:#9d174d;padding:8px 16px;border-radius:30px;font-size:14px;font-weight:700;margin-bottom:20px}
+.hero h1{font-size:52px;line-height:1.12;margin-bottom:16px}.hero h1 span{color:#9d174d}.hero p{max-width:760px;margin:auto;color:#74646b;font-size:18px;line-height:1.7}
+.section{max-width:1250px;margin:auto;padding:60px 25px}.heading{text-align:center;margin-bottom:34px}.heading h2{font-size:34px}.heading p{color:#7b6c73;margin-top:8px}
+.category{margin-bottom:62px}.category-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px}.category-head h3{font-size:28px;color:#3c2932}.category-head p{color:#8a747e}.see{color:#9d174d;text-decoration:none;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:white;border:1px solid #eee1e7;border-radius:17px;overflow:hidden;box-shadow:0 5px 18px rgba(50,20,35,.07);transition:.25s}.card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(50,20,35,.13)}
+.card img{width:100%;height:270px;object-fit:cover;display:block;background:#f5edf1}.body{padding:17px}.body h4{font-size:18px;margin-bottom:7px}.body p{font-size:14px;color:#7c6c73;line-height:1.5;min-height:42px}.price{font-size:19px;font-weight:800;color:#9d174d;margin:13px 0}.btn{display:block;text-align:center;background:#9d174d;color:white;text-decoration:none;border:0;border-radius:10px;padding:11px;font-weight:700;cursor:pointer;width:100%}.btn:hover{background:#7f123e}
+footer{text-align:center;background:#241b20;color:#fff;padding:38px 20px}.footer-logo{font-size:25px;font-weight:800;margin-bottom:8px}footer p{color:#cdbfc5;font-size:14px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:42px}}
+@media(max-width:650px){header{padding:14px 18px}.logo{font-size:24px}.nav a:not(.cart){display:none}.hero{padding:55px 18px}.hero h1{font-size:34px}.section{padding:45px 16px}.grid{grid-template-columns:1fr}.category-head{display:block}.category-head p{margin-top:5px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="/">Aamako Saree</a>
+<nav class="nav">
+<a href="#menu">Saree Menu</a><a href="/favorites.html">♡ Favorites</a><a class="cart" href="/cart.html">🛒 Cart</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="badge">✨ Aamako Saree Collection 2026</div>
+<h1>तिमीलाई सुहाउने <span>सारी</span> खोजौं</h1>
+<p>सुन्दर design, आकर्षक रंग र प्रत्येक अवसरका लागि मनपर्ने सारीहरू — Aamako Saree मा आफ्नो style रोज्नुहोस्।</p>
+</section>
+
+<main class="section" id="menu">
+<div class="heading"><h2>Our Saree Collection</h2><p>प्रत्येक collection मा ४ वटा विशेष सारीहरू</p></div>
+
+<div id="categories"></div>
+</main>
+
+<footer><div class="footer-logo">Aamako Saree</div><p>© 2026 Aamako Saree. All rights reserved.</p></footer>
+
+<script>
+const categories=[
+{ id:1,title:"Yo Saree lagaye paxi lastai dami dekhinxau",desc:"लाएपछि look नै change हुने stylish saree",products:[
+["Royal Red Saree","Bold red saree with golden border",4200],["Wine Beauty Saree","Elegant wine shade for evening look",4800],["Maroon Queen Saree","Classic maroon party collection",4500],["Ruby Shine Saree","Rich ruby tone with beautiful work",5200]]},
+{ id:2,title:"Yo Saree ma chwakha Dekhinxeu",desc:"Simple तर छ्वाक्क देखिने collection",products:[
+["Pink Glow Saree","Soft pink shade with delicate border",3900],["Sky Blue Saree","Fresh blue look for daytime",4100],["Peach Charm Saree","Warm peach tone with elegant finish",4300],["Lavender Grace Saree","Modern lavender festive saree",4600]]},
+{ id:3,title:"Timile launai parne Saree",desc:"Wardrobe मा हुनैपर्ने timeless designs",products:[
+["Classic Green Saree","Traditional green with golden detail",4000],["Purple Classic Saree","Deep purple premium collection",4700],["Mustard Silk Saree","Warm mustard festive style",4400],["Teal Elegance Saree","Teal shade with rich border",4900]]},
+{ id:4,title:"Hot Saree",desc:"Party, function र special night का लागि",products:[
+["Hot Magenta Saree","Statement magenta party look",5100],["Black Gold Saree","Black and gold glamorous style",5600],["Royal Purple Saree","Bold purple premium party saree",5400],["Hot Orange Saree","Bright orange celebration look",5000]]}
+];
+let productId=1;
+function render(){
+document.getElementById("categories").innerHTML=categories.map(c=>{
+const start=(c.id-1)*4;
+return `<section class="category">
+<div class="category-head"><div><h3>${c.title}</h3><p>${c.desc}</p></div><a class="see" href="/menu.html?category_id=${c.id}">View all →</a></div>
+<div class="grid">${c.products.map((p,i)=>{const id=start+i+1;return `<article class="card"><img src="/assets/sarees/saree-${String(id).padStart(2,"0")}.JPG" alt="${p[0]}"><div class="body"><h4>${p[0]}</h4><p>${p[1]}</p><div class="price">¥${p[2].toLocaleString()}</div><button class="btn" onclick="addToCart(${id},'${p[0]}',${p[2]},${c.id})">🛒 Add to Cart</button><div style="display:flex;gap:8px;margin-top:8px"><button class="btn" style="background:#fff;color:#9d174d;border:1px solid #9d174d" onclick="addFavorite(${id})">❤️ Favorite</button><a class="btn" style="background:#fff;color:#9d174d;border:1px solid #9d174d;text-align:center;text-decoration:none" href="/reviews.html?saree_id=${id}">⭐ Reviews</a></div></div></article>`}).join("")}</div></section>`}).join("");
+}
+function addFavorite(id){let u=null;try{u=JSON.parse(localStorage.getItem("aamakoUser")||localStorage.getItem("user")||"null")}catch(e){}if(!u||!u.id){alert("Please login first.");location.href="/login.html";return}fetch("/favorites",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({user_id:u.id,saree_id:id})}).then(r=>r.json()).then(d=>alert(d.already_exists?"Already in favorites ❤️":"Added to favorites ❤️")).catch(()=>alert("Could not add favorite."))}
+function addToCart(id,name,price,categoryId){
+let cart=JSON.parse(localStorage.getItem("aamako_cart")||"[]");
+const old=cart.find(x=>Number(x.id)===Number(id));
+if(old) old.quantity=Number(old.quantity||0)+1;
+else cart.push({id,saree_id:id,category_id:categoryId,name,price,image:`/assets/sarees/saree-${String(id).padStart(2,"0")}.JPG`,quantity:1});
+localStorage.setItem("aamako_cart",JSON.stringify(cart));alert(name+" added to cart!");
+}
+render();
+</script>
+</body>
+</html>
