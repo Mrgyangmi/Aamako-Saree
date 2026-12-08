@@ -1684,9 +1684,5 @@ app.listen(
       `Server running on http://localhost:${PORT}`
     );
 
-    console.log(
-      "MySQL connected!"
-    );
-
   }
 );
