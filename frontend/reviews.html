@@ -15,12 +15,12 @@
     }
 
     body {
-      background: #f5f5f5;
-      color: #222;
+      background: #fbf7f8;
+      color: #241b20;
     }
 
     header {
-      background: #ff6b00;
+      background: #9d174d;
       color: white;
       padding: 18px 30px;
       display: flex;
@@ -50,11 +50,11 @@
       padding: 25px;
       border-radius: 15px;
       margin-bottom: 25px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+      box-shadow: 0 3px 12px rgba(50, 20, 35,0.08);
     }
 
     .saree-card h2 {
-      color: #ff6b00;
+      color: #9d174d;
       margin-bottom: 8px;
     }
 
@@ -67,7 +67,7 @@
       padding: 25px;
       border-radius: 15px;
       margin-bottom: 30px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+      box-shadow: 0 3px 12px rgba(50, 20, 35,0.08);
     }
 
     .review-form h3 {
@@ -96,7 +96,7 @@
     }
 
     button {
-      background: #ff6b00;
+      background: #9d174d;
       color: white;
       border: none;
       padding: 12px 25px;
@@ -107,7 +107,7 @@
     }
 
     button:hover {
-      background: #e85d00;
+      background: #7f123e;
     }
 
     .message {
@@ -137,7 +137,7 @@
       padding: 20px;
       border-radius: 12px;
       margin-bottom: 15px;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+      box-shadow: 0 3px 10px rgba(50, 20, 35,0.07);
     }
 
     .review-top {
@@ -175,13 +175,13 @@
       padding: 35px;
       text-align: center;
       border-radius: 12px;
-      color: #777;
+      color: #7b6c73;
     }
 
     .loading {
       text-align: center;
       padding: 30px;
-      color: #777;
+      color: #7b6c73;
     }
 
     @media (max-width: 600px) {
@@ -207,18 +207,29 @@
         align-items: flex-start;
       }
     }
-  </style>
+  
+    /* Aamako Saree header (same as Home and Saree Menu pages) */
+    header.site-header{background:rgba(255,255,255,.97);color:#241b20;height:auto;padding:16px 45px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 15px rgba(60,20,40,.08);position:sticky;top:0;z-index:100}
+    .site-header .logo{font-size:31px;font-weight:800;color:#9d174d;letter-spacing:-1px;text-decoration:none;cursor:pointer}
+    .site-header .nav{display:flex;align-items:center;gap:8px}
+    .site-header .nav a{color:#4b3540;text-decoration:none;font-weight:600;font-size:15px;margin:0;padding:10px 13px;border-radius:9px;opacity:1}
+    .site-header .nav a:hover{background:#fff0f5;color:#9d174d}
+    .site-header .nav a.cart{background:#9d174d;color:#fff}
+    .site-header .nav a.cart:hover{background:#7f123e;color:#fff}
+    @media(max-width:650px){header.site-header{padding:14px 18px}.site-header .logo{font-size:24px}.site-header .nav a:not(.cart){display:none}}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>⭐ Aamako Saree Reviews</h1>
-
-    <div>
+  <header class="site-header">
+    <a class="logo" href="/">Aamako Saree</a>
+    <nav class="nav">
       <a href="/">Home</a>
-      <a href="/cart.html">Cart</a>
-    </div>
+      <a href="/orders.html">📦 Orders</a>
+      <a href="/favorites.html">♡ Favorites</a>
+      <a class="cart" href="/cart.html">🛒 Cart</a>
+    </nav>
   </header>
 
 
